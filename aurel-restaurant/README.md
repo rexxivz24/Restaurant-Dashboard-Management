@@ -37,3 +37,10 @@ A dark role switcher at the very top lets you preview:
 - Admin
 
 The customer table selector simulates opening the website from a table-specific QR code. The actual QR URL and secure table identification will be connected in the backend stage.
+
+## Screenshots
+- [Customer homepage](./screenshots/customer-homepage.png)
+- [Customer menu](./screenshots/customer-menu.png)
+- [Kitchen dashboard](./screenshots/kitchen-dashboard.png)
+- [Waiter floor plan](./screenshots/waiter-floor-plan.png)
+- [Waiter floor plan with reservation](./screenshots/waiter-reservation-view.png)
